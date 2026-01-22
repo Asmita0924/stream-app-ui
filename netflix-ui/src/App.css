@@ -1,0 +1,240 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f6f7fb;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  padding: 25px;
+  background: linear-gradient(180deg, #111, #1b1b1b);
+  color: white;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.5);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #e50914;
+  margin-bottom: 30px;
+}
+
+.sidebar li {
+  list-style: none;
+  padding: 10px 0;
+  cursor: pointer;
+  color: #555;
+  transition: 0.2s;
+}
+
+.sidebar li:hover {
+  color: #e50914;
+  transform: translateX(5px);
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 30px 50px;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.topbar input {
+  width: 300px;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  background: #eaeaea;
+}
+
+/* Hero */
+.hero {
+  height: 300px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* overlay */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.85), transparent);
+  z-index: 1;   /* 👈 important */
+}
+
+/* text container */
+.hero-content {
+  position: relative;
+  z-index: 2;   /* 👈 ABOVE overlay */
+}
+
+
+
+.play-btn {
+  background: #e50914;
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(229,9,20,0.5);
+}
+
+.play-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(229,9,20,0.7);
+}
+
+
+.info-btn {
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 35px;
+}
+
+/* Party cards */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.party-card {
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  width: 180px;
+  transition: 0.2s;
+}
+
+.party-card:hover {
+  transform: translateY(-5px);
+}
+
+.party-card img {
+  border-radius: 50%;
+}
+
+/* Movies */
+.movies {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+}
+
+.movie-poster {
+  width: 160px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-poster:hover {
+  transform: scale(1.15);
+  z-index: 10;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* Sidebar menu buttons */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #444;
+  transition: all 0.25s ease;
+  text-align: left;
+}
+.menu-btn.active {
+  background: #e50914;
+  color: white;
+  box-shadow: 0 0 15px rgba(229,9,20,0.6);
+}
+
+
+/* hover effect */
+.menu-btn:hover {
+  background: #f2f2f2;
+  transform: translateX(5px);
+}
+
+/* active button (selected page) */
+.menu-btn.active {
+  background: #e50914;
+  color: white;
+  font-weight: 600;
+}
+
+/* icon size */
+.icon {
+  font-size: 18px;
+}
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.movie-card small {
+  color: gray;
+}
+
+.movie-card button {
+  background: #e50914;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.search-bar {
+  padding: 10px 15px;
+  width: 250px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 20px;
+}
