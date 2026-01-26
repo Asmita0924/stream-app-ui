@@ -52,23 +52,27 @@ Tech Stack:
 
 Project Structure:
 src/
-┣ components/
-┃ ┣ Sidebar.jsx
-┃ ┣ Topbar.jsx
-┃ ┣ Hero.jsx
-┃ ┣ MovieRow.jsx
-┃ ┗ CardRow.jsx
-┣ pages/
-┃ ┣ Browse.jsx
-┃ ┣ Watchlist.jsx
-┃ ┣ ComingSoon.jsx
-┃ ┣ Friends.jsx
-┃ ┗ Settings.jsx
-┣ data/
-┃ ┗ movies.js
-┣ App.jsx
-┣ main.jsx
-┗ App.css
+├── components/
+│   ├── Sidebar.jsx
+│   ├── Topbar.jsx
+│   ├── Hero.jsx
+│   ├── MovieRow.jsx
+│   └── CardRow.jsx
+│
+├── pages/
+│   ├── Browse.jsx
+│   ├── Watchlist.jsx
+│   ├── ComingSoon.jsx
+│   ├── Friends.jsx
+│   └── Settings.jsx
+│
+├── data/
+│   └── movies.js
+│
+├── App.jsx
+├── main.jsx
+└── App.css
+
 
 Installation & Setup:
 Clone the repository:
