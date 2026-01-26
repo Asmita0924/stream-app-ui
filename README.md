@@ -51,6 +51,9 @@ Tech Stack:
 | LocalStorage | Persistent watchlist storage |
 
 Project Structure:
+## Project Structure
+
+```text
 src/
 ├── components/
 │   ├── Sidebar.jsx
@@ -58,20 +61,19 @@ src/
 │   ├── Hero.jsx
 │   ├── MovieRow.jsx
 │   └── CardRow.jsx
-│
 ├── pages/
 │   ├── Browse.jsx
 │   ├── Watchlist.jsx
 │   ├── ComingSoon.jsx
 │   ├── Friends.jsx
 │   └── Settings.jsx
-│
 ├── data/
 │   └── movies.js
-│
 ├── App.jsx
 ├── main.jsx
 └── App.css
+```
+
 
 
 Installation & Setup:
